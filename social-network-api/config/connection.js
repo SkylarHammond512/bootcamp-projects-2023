@@ -1,5 +1,8 @@
 const { connect, connection } = require('mongoose');
+require('dotenv').config();
 
-connect('REDACTED_MONGODB_URI');
+const connectionString = process.env.MONGODB_URI;
+
+connect(connectionString);
 
 module.exports = connection;
