@@ -1,6 +1,6 @@
 # 2023 projects
 
-Web projects I wrote in 2023 during the UT Austin full-stack bootcamp, moved here from my older account (SkylarHammond55). Each folder is one project, with its original commit history.
+Web projects I wrote in 2023 during the UT Austin full-stack bootcamp. Each folder is one project, with its original commit history.
 
 | Folder | What it is | Built with |
 | --- | --- | --- |

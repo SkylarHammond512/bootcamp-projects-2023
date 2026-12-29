@@ -9,7 +9,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SkylarHammond55/socialnetworkapi.git"
+    "url": "git+https://github.com/SkylarHammond512/bootcamp-projects-2023.git",
+    "directory": "social-network-api"
   },
   "keywords": [
     "MongoDB",
@@ -19,9 +20,9 @@
   "author": "Skylar Hammond",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/SkylarHammond55/socialnetworkapi/issues"
+    "url": "https://github.com/SkylarHammond512/bootcamp-projects-2023/issues"
   },
-  "homepage": "https://github.com/SkylarHammond55/socialnetworkapi#readme",
+  "homepage": "https://github.com/SkylarHammond512/bootcamp-projects-2023/tree/main/social-network-api#readme",
   "dependencies": {
     "dotenv": "^16.3.1",
     "express": "^4.17.1",

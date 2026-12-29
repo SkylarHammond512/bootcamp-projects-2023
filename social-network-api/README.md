@@ -38,4 +38,4 @@ This project is licensed under MIT. Please check LICENSE document in repository 
 
 ## Questions
 
-If you have any questions, feel free to reach me at [GitHub](https://github.com/SkylarHammond55/socialnetworkapi).
+If you have any questions, feel free to reach me at [GitHub](https://github.com/SkylarHammond512).

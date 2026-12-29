@@ -32,4 +32,4 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
   ## CONTACTS
-  GitHub: [SkylarHammond55](https://github.com/SkylarHammond55)
+  GitHub: [SkylarHammond512](https://github.com/SkylarHammond512)
