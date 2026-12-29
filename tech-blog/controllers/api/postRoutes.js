@@ -17,21 +17,22 @@ router.post('/', withAuth, async (req, res) => {
 
 router.put('/:id', withAuth, async (req, res) => {
     try {
-        const post = await Post.update({
-            title: req.body.title,
-            text: req.body.text
-        },
-        {
+        const post = await Post.findOne({
             where: {
                 id: req.params.id,
                 user_id: req.session.user_id,
             },
         });
 
-        if (!post[0]) {
+        if (!post) {
             res.status(404).json({ message: 'No post found with this id!' });
             return;
         }
+
+        await post.update({
+            title: req.body.title,
+            text: req.body.text,
+        });
 
         res.status(200).json(post);
     } catch (err) {
