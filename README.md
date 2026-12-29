@@ -12,4 +12,4 @@ Web projects I wrote in 2023 during the UT Austin full-stack bootcamp, moved her
 | [quiz-code](quiz-code) | Timed JavaScript quiz with saved high scores | JavaScript, HTML, CSS |
 | [svg-logo-generator](svg-logo-generator) | Command-line tool that makes a simple SVG logo | Node, Inquirer |
 
-Not all of them run as they are yet.
+The weather dashboard needs your own OpenWeather API key in `script.js`.

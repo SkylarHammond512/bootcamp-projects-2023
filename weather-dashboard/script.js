@@ -1,7 +1,7 @@
 const apiKey = "YOUR_OPENWEATHER_API_KEY";
 
 function searchWeather(city) {
-  const weatherUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}`;
+  const weatherUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=imperial&appid=${apiKey}`;
 
   fetch(weatherUrl)
     .then(response => response.json())
@@ -20,7 +20,7 @@ function displayCurrentWeather(weatherData, city) {
   currentWeather.innerHTML = `
     <h2>${city}</h2>
     <p>Date: ${new Date().toLocaleDateString()}</p>
-    <p>Temperature: ${temperatureFahrenheit}°F</p>
+    <p>Temperature: ${weatherData.main.temp}°F</p>
     <p>Humidity: ${weatherData.main.humidity}%</p>
     <p>Wind Speed: ${weatherData.wind.speed} mph</p>
   `;
